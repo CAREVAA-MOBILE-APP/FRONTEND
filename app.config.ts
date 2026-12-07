@@ -17,6 +17,7 @@ export default ({ config }: ConfigContext): ExpoConfig => ({
   ...config,
   name: 'Carevaa', // same name in every build (Expo Go, test APK and store build)
   slug: 'carevaa',
+  owner: 'tescoerm',
   scheme: 'carevaa',
   version: '1.0.0',
   orientation: 'default',
@@ -63,6 +64,7 @@ export default ({ config }: ConfigContext): ExpoConfig => ({
     appEnv: APP_ENV,
     apiUrl: (process.env.EXPO_PUBLIC_API_URL || (APP_ENV === 'development' ? '' : LIVE_API) || LIVE_API).replace(/\/$/, ''),
     // filled in by "eas init" (see README)
-    eas: { projectId: process.env.EAS_PROJECT_ID },
+    // Expo project @tescoerm/carevaa (created by "eas init" / first "eas build")
+    eas: { projectId: process.env.EAS_PROJECT_ID || 'de7af9d6-809f-4f28-a652-a05d799e404b' },
   },
 });
