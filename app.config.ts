@@ -55,7 +55,7 @@ export default ({ config }: ConfigContext): ExpoConfig => ({
     'expo-secure-store',
     'expo-image',
     'expo-font',
-    ['expo-splash-screen', { image: './assets/splash-icon.png', imageWidth: 220, resizeMode: 'contain', backgroundColor: '#FFFFFF' }],
+    ['expo-splash-screen', { image: './assets/splash-icon.png', imageWidth: 288, resizeMode: 'contain', backgroundColor: '#FFFFFF' }],
     ['expo-notifications', { icon: './assets/notification-icon.png', color: '#D9466F' }],
     ['expo-location', { locationWhenInUsePermission: 'Carevaa uses your location to fill in your address and PIN code for home visits.', locationAlwaysAndWhenInUsePermission: false, locationAlwaysPermission: false, motionUsagePermission: false, isAndroidBackgroundLocationEnabled: false, isIosBackgroundLocationEnabled: false }],
   ],
